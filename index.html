@@ -35,7 +35,7 @@ h3{color:var(--purple);font-size:21px;letter-spacing:-.02em;line-height:1.25}
 ol{list-style:none;padding:0}
 ol li{font-size:14.5px;line-height:1.52;color:var(--muted)}
 ol li+li{margin-top:22px}
-ol a{display:block;font-size:17px;line-height:1.4;letter-spacing:-.012em;font-weight:600;margin-bottom:4px;text-wrap:pretty}
+ol a,ol .paper-title{display:block;font-size:17px;line-height:1.4;letter-spacing:-.012em;font-weight:600;margin-bottom:4px;text-wrap:pretty}
 ol strong{color:var(--ink)}
 ol em{display:block;margin-top:2px;color:#544758}
 footer{display:flex;gap:14px;justify-content:flex-end;flex-wrap:wrap;padding:23px 0 44px;font-size:14px}
@@ -44,7 +44,7 @@ body{font-size:15px}header{padding:30px 0 24px;grid-template-columns:1fr 106px;c
 h1{font-size:32px}.role{font-size:16px}.links{grid-column:1/-1;gap:6px 17px;margin-top:5px;font-size:14px}
 header img{grid-row:1/3}.year{grid-template-columns:1fr;padding-top:19px}h3{font-size:19px;margin-bottom:15px}
 h2{font-size:21px;margin-top:26px}aside{padding:13px 15px}
-#publications{gap:12px}.years{gap:11px;font-size:14px}ol a{font-size:16px}ol li{font-size:14px}
+#publications{gap:12px}.years{gap:11px;font-size:14px}ol a,ol .paper-title{font-size:16px}ol li{font-size:14px}
 }
 @media(max-width:510px){
 header{grid-template-columns:1fr 77px;gap:0 10px;padding-top:21px}header img{grid-row:1}
@@ -79,7 +79,7 @@ ol li:target{background:#f8f4f9;box-shadow:0 0 0 8px #f8f4f9}
 <h2>About</h2>
 <p>My research focuses on knowledge graphs, large language models (LLMs), and AI for Operations Research (AI for OR). I study how LLMs <a href="#rar">reason over knowledge graphs</a> and how LLM-based agents can help formulate optimization problems, solve them, and evaluate the solutions.</p>
 <p>I also study how these methods can address problems in industry and finance.</p>
-<p>My work has appeared in IEEE TPAMI, IEEE TAFFC, and the proceedings of ACL and ACM Multimedia. Our paper <a href="#dense-atomic">Dense-ATOMIC</a> won an Outstanding Paper Award at ACL 2023.</p>
+<p>I have published in IEEE TPAMI and IEEE TAFFC. My papers have been accepted at conferences including ICLR, AAAI, and ACL. Our paper <a href="#dense-atomic">Dense-ATOMIC</a> won an Outstanding Paper Award at ACL 2023.</p>
 <p>I have served as an Area Chair for conferences including ACL and NLPCC. I review for venues such as IEEE TPAMI, EMNLP, NeurIPS, and ICML.</p>
 </section>
 <section aria-labelledby="pub-title">
@@ -87,6 +87,8 @@ ol li:target{background:#f8f4f9;box-shadow:0 0 0 8px #f8f4f9}
 <section class="year" id="y2027"><h3>2027</h3><ol>
 <li><a href="https://arxiv.org/abs/2609.06100">VERPO: Verified Evidence Regularized Policy Optimization</a>
 <div>Haijiang Li, Chengyu Lv, Yi Zhang, Rui Qian, Zhibing Zhang, <strong>Xiangqing Shen</strong>, Junjie Yang, Yuchen Zhang, Wenyuan Jiang, Hanqing Hu, Cangqi Zhou</div><em>ICLR 2027 (accepted)</em></li>
+<li><span class="paper-title">Edited but Not Used: Training LLMs to Use Edited Knowledge in Multi-Hop Reasoning</span>
+<div>Zilu Dong, <strong>Xiangqing Shen</strong>, Jianfei Yu, Rui Xia</div><em>AAAI 2027 (accepted)</em></li>
 </ol></section>
 <section class="year" id="y2026"><h3>2026</h3><ol>
 <li id="rar"><a href="https://doi.org/10.1109/TPAMI.2026.3665645">Reason-Align-Respond: Aligning LLM Reasoning With Knowledge Graphs for KGQA</a>
